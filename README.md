@@ -116,7 +116,7 @@ The dashboard provides an interactive view of business performance through diffe
 
 <!-- Add your main dashboard screenshot here -->
 
-![Sales Dashboard Overview](images/dashboard_overview.png)
+![Sales Dashboard Overview](Image/Screenshot.png)
 
 Focus areas:
 - Overall sales and profit performance.
